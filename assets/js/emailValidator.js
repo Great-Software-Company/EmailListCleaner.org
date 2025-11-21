@@ -48,7 +48,7 @@ const unlikelyPatterns = [
     
     // Mispelled hotmail domainparts:
     'hotmaail.com', 'hotmai.com', 'hotmal.com', 'hotmial.com', 'hotmali.com', 'hotmsil.com', 'hotail.com', 'hotmaiil.com', 'htomail.com',
-    'hotmale.com', 'hotmain.com', 'hotmail.com', 'hotmai.com', 'hotmal.com', 'hotmial.com', 'hotmali.com', 'hotmsil.com', 'hotail.com', 
+    'hotmale.com', 'hotmain.com', 'hotmai.com', 'hotmal.com', 'hotmial.com', 'hotmali.com', 'hotmsil.com', 'hotail.com', 
     'hotmaiil.com', 'htomail.com', 'hotmai.com', 'hotmal.com', 'hotmial.com', 'hotmali.com', 'hotmsil.com', 'hotail.com', 'hotmaiil.com', 'htomail.com',
     'hotmail.cm',
     
